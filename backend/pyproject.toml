@@ -105,6 +105,8 @@ strict = true
 plugins = ["pydantic.mypy"]
 warn_unused_ignores = true
 disallow_untyped_defs = true
+# The OpenTelemetry instrumentors ship py.typed with untyped constructors.
+untyped_calls_exclude = ["opentelemetry.instrumentation"]
 
 [[tool.mypy.overrides]]
 # Optional secret-store SDKs: imported lazily and only when that backend
