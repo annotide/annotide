@@ -1931,7 +1931,7 @@ class BodyUploadImportJobApiV1ProjectsProjectIdImportsUploadPost(TypedDict):
     attribute_mapping: NotRequired[str | None]
     class_mapping: NotRequired[str | None]
     dry_run: NotRequired[bool]
-    file: str
+    file: bytes
     format: str
     label_schema_version_id: NotRequired[str | None]
     status: NotRequired[ImportStatus]
